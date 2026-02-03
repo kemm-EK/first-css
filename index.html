@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cascading and specificity</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Eksempel på cascading</h1>
+    </header>
+    <main>
+      <section>
+        <h2>Hvad kommer først</h2>
+        <p>Som udgangspunkt overskriver en deklaration alle tidligere deklarationer af samme element</p>
+        <p>Men hvem kunne dog finde på sådan noget?</p>
+      </section>
+      <section>
+        <h2>Hvad betyder &quot;specificity&quot;</h2>
+        <p>Men hvis vi deklarerer en værdi vha. en overordnet selector og samtidigt en mere specifik selector, vil det være den specifikke selector der gælder.</p>
+        <p>Dette er uanset rækkefølgen i css dokumentet</p>
+      </section>
+    </main>
+  </body>
+</html>

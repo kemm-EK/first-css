@@ -1,0 +1,141 @@
+/* Første eksempel */
+
+/* p {
+  color: #ccc;
+}
+p {
+  color: #f00;
+} */
+
+/* Andet eksempel */
+
+/* section {
+  color: #ccc;
+} */
+/* p {
+  color: #f00;
+} */
+
+/* Tredje eksempel */
+/* p {
+  color: #f00;
+}
+section {
+  color: #ccc;
+}
+body {
+  color: #cc2;
+} */
+
+/* Fjerde eksempel */
+/* h1,
+h2 {
+  font-style: italic;
+} */
+
+/* Femte eksempel */
+/* section {
+  margin-top: 30px;
+} */
+
+/* ******************************** Udforsk på egen hånd ***************************************** */
+/* Nogle ting vi kan gøre i CSS */
+/* Vi kan lave farver */
+/* section {
+  background-color: #cab;
+} */
+/* Vi kan ændre font og sætte en farve & font-størrelse på tekst og mellemrum mellem bogstaverne*/
+/* h1 {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", sans-serif;
+  color: #345;
+}
+h2 {
+  letter-spacing: 3px;
+}
+main {
+  font-family: Arial, sans-serif;
+} */
+/* p {
+  font-size: 1.2rem;
+  color: #666;
+} */
+/* Vi kan lave rammer og give dem runder hjørner */
+/* section {
+  border-width: 2px;
+  border-style: solid;
+  border-color: #ccc;
+  border-bottom-right-radius: 25px;
+} */
+/* h2 {
+  border-bottom: 1px solid #a5c;
+} */
+/* Vi kan lave margin rundt om elementer */
+/* section {
+  margin-top: 30px;
+  margin-left: 2rem;
+  margin-right: 2rem;
+} */
+/* Vi kan lave space mellem en ramme og indholdet */
+/* section {
+  padding: 1rem;
+} */
+
+/* Et par eksempler på nogle andre sjove ting */
+/* Nogle af eksemplerne herunder er lidt mere avancerede */
+/* Kig på dem, hvis du har lyst og overskud */
+
+/* Skygger */
+/* section {
+  box-shadow: 2px 2px 5px #444;
+} */
+/* Lav tekst til store bogstaver */
+/* h2 {
+  text-transform: uppercase;
+} */
+/* Juster linjehøjden */
+/* p {
+  line-height: 1.5;
+} */
+/* Centrer tekst */
+/* h2 {
+  text-align: center;
+} */
+/* Vi kan sætte bredden på et element */
+/* section {
+  width: 65ch;
+} */
+/* Prøv at bevæg musen henover h2-overskriften */
+/* h2:hover {
+  color: #f00;
+} */
+
+/* Og nu bliver det lidt mere avanceret igen :) */
+
+/* Vi kan lave glidende overgang når noget ændrer sig */
+/* Her er det h2-overskriftens farveskift, der bliver flydende */
+/* h2 {
+  transition: color 0.3s ease;
+} */
+/* Vi kan lave animationer */
+/* @keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+} */
+/* Her bruges keyframe-animationen der er lavet i linje 120-127 */
+/* section {
+  animation: fadeIn 1s ease-in;
+} */
+/* Vi kan lave pseudo-klasser og pseudo-elementer */
+/* Her vælger vi første bogstav i hver paragraf */
+/* p::first-letter {
+  font-size: 2rem;
+  color: #a5c;
+} */
+/* Her laver vi en effekt når musen bevæger sig over en paragraf */
+/* p:hover {
+  background-color: #eee;
+} */
